@@ -1,0 +1,14 @@
+# WOW UNI: plain static site, no build step.
+[build]
+  publish = "."
+
+# The live Studio's server side (login and publishing) lives here.
+[functions]
+  directory = "netlify/functions"
+
+# The Studio is private: keep it out of search engines and never cache it.
+[[headers]]
+  for = "/studio/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-store"
