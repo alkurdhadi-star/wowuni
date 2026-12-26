@@ -8,7 +8,7 @@
   var MAIN = false;           /* theWOWsociety site (with WOW UNI inside) or the WOW UNI site */
   var UNI_PAGES = [
  { r: '', l: 'Home' }, { r: 'cover', l: 'Cover' }, { r: 'communities', l: 'Community' }, { r: 'capsules', l: 'Privileges' }, { r: 'opportunities', l: 'Opportunities' }, { r: 'wallet', l: 'Wallet and card' }, { r: 'become-a-partner', l: 'Partners' },
- { r: 'wow-story', l: 'Our Story' }, { r: 'register', l: 'Membership waitlist' }, { r: 'ambassadors', l: 'Ambassador waitlist' }
+ { r: 'wow-story', l: 'Our Story' }, { r: 'register', l: 'Request information' }, { r: 'ambassadors', l: 'Ambassador application' }
  ];
  var GROUPS = MAIN ? [
     { kind: 'main', src: 'index.html', title: 'theWOWsociety', pages: [
